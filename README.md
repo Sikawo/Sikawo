@@ -1,40 +1,42 @@
 # Kojiro Mukai, Ph.D.
 
-**Experimental Biologist | Innate Immunity | Host–Pathogen Interactions | Quantitative Cell Biology**
+**Experimental Biologist | AI-Assisted Scientific Discovery | Quantitative Cell Biology**
 
-Research Fellow at the National Institutes of Health (NIH), USA.
+Research Fellow at the National Institutes of Health (NIH), USA. I study innate immunity and intracellular membrane biology, and design AI-assisted research systems that help scientists ask better questions, evaluate evidence, and make discoveries.
 
-## Research
+[Google Scholar](https://scholar.google.com/citations?user=xCe7_T8AAAAJ) · [ORCID](https://orcid.org/0000-0001-9806-910X)
 
-I am an experimental biologist studying how intracellular membrane trafficking and innate immune signaling regulate host responses to infection.
+## Scientific discovery
 
-My research has contributed to understanding STING activation and trafficking, the regulation of innate immune signaling, and how host negative feedback establishes thresholds for viral replication.
+My research combines mechanistic cell biology, quantitative microscopy, lipid biochemistry, and mathematical modeling. I am especially interested in observations that challenge established explanations.
 
-[Google Scholar](https://scholar.google.com/citations?user=xCe7_T8AAAAJ) | [ORCID](https://orcid.org/0000-0001-9806-910X)
+- **Infection thresholds:** Co-first author of our [Cell study (2026)](https://doi.org/10.1016/j.cell.2026.10.004), combining quantitative experiments and mathematical modeling. Highlighted in [Science](https://doi.org/10.1126/science.aep0513) (*Viruses work as a mob*) and *Nature Immunology* (2026).
+- **STING signaling:** First-author studies in *Nature Communications* (2016, 2021) identified the importance of Golgi palmitoylation and membrane trafficking in innate immune regulation.
+- **Cellular mechanisms:** Co-first-author studies in *Nature Cell Biology* (2023) and *Nature Communications* (2024) connected unexpected cellular observations and single-molecule imaging to new mechanistic insights.
 
-## AI-Assisted Research Software Development
+My publications have received **over 3,300 citations** (Google Scholar, November 2026).
 
-Alongside my experimental research, I design and lead the development of scientific software using AI-assisted programming. I identify scientific needs, specify workflows, guide implementation, and critically evaluate the results. My goal is not to develop AI models, but to use AI to make experimental research more rigorous, efficient, and accessible.
+## AI and scientific software
 
-**Selected projects**
+I bring the perspective of an experimental scientist to AI-assisted tool development: I define scientific requirements, guide implementation with coding agents, design evaluation criteria, and compare outputs against established methods and independent evidence.
 
-- **AI-Native Lab** — A modular environment intended to provide scientific, computational, technical, and administrative assistance to every laboratory member.
-- **Scientific Discovery Engine (SDE)** — An evidence-based framework for organizing observations, challenging hypotheses, and generating testable predictions while keeping scientific decisions with researchers.
-- **Microscopy Quantification & Lab Analysis Tools** — Working components for single-cell data summaries, statistical analysis, quality control, reproducible reports, and publication-oriented plots.
-- **GatedSprint** — Human-supervised workflows for planning, reviewing, and refining research-related documents and applications.
+| Project | Objective and current work |
+| --- | --- |
+| **AI-Native Lab** / Research environment | Give each laboratory member the scientific, computational, technical, and administrative support that is usually available only in well-resourced laboratories. Integrate persistent, source-linked research context, reusable workflows, independent critique, and human oversight across AI models. Trainee onboarding pilot underway. |
+| **Scientific Discovery Engine (SDE)** | Explore hypotheses systematically by connecting hypothesis generation, public-data analysis, evidence assessment, and decisions about what to test next. The prototype uses synthetic workflow validity checks and fixed-budget comparisons to assess alternative approaches. |
+| **Quantitative microscopy and lab analysis** | Migrate my self-written ImageJ automation (approximately 3,000–5,000 lines) to AI-assisted Python. Develop single-cell quantification, statistical analysis, quality control, and reproducible reporting; compare selected outputs with established analysis tools and visual review. |
 
-### Evidence of implementation (October 2026)
+### Implementation and evaluation
 
-- **Quantitative microscopy:** Implemented a downstream analysis workflow for ImageJ/Cellpose-derived cell-level CSV data, including statistical comparisons and CSV/Excel/SVG/PDF reporting. The repository's recorded post-merge verification passed **770 tests (3 skipped)**. Raw-image segmentation and real-world runtime qualification are separate development stages.
-- **AI-Native Lab / SDE:** A **five-component synthetic integration test** passed across the research workflow framework and domain adapters. An additional **10-case synthetic scientific-safeguard benchmark** tests failure modes such as pseudoreplication and causal overreach.
-- **Research infrastructure:** Coordinating **nine active repositories** with separated reusable tools, private research knowledge, configuration, and domain-specific analysis.
+- **Microscopy software:** A November 13, 2026 continuous integration run passed **935 software tests** (3 skipped). This complements, but does not replace, scientific validation against research data.
+- **Discovery workflows:** Synthetic test cases assess workflow behavior, evidence handling, and reasoning failure modes. These are not formal LLM performance benchmarks or evidence of autonomous scientific discovery.
+- **Responsible AI:** Design source-traceable research workflows, human review of consequential decisions, and data-handling boundaries consistent with institutional requirements.
 
-These are verified software-development milestones, not claims of autonomous scientific discovery or completed laboratory-wide deployment. Most source repositories remain private.
+Most development repositories are private to protect research information and ongoing work. This profile describes project goals and non-confidential milestones without exposing research data or internal code.
 
-## Vision: An AI-Native Research Laboratory
+## Why I build these systems
 
-My long-term goal is to make advanced research support accessible to every scientist, including students without programming experience. Capabilities that have traditionally required a dedicated computational collaborator, technical specialist, or administrative assistant should become easier for all laboratory members to use.
+As an assistant professor in Japan, I helped establish a laboratory from the ground up, coordinating equipment, infrastructure, research operations, student training, and scientific projects. That experience taught me how strongly access to expertise and technical support shapes the questions scientists can pursue.
 
-Rather than requiring researchers to learn and manage many separate tools, **AI-Native Lab aims to identify and connect the right capabilities through a simple interface**, with human oversight of scientific reasoning, sensitive information, and consequential actions.
+My goal is to make constructive scientific dialogue and reliable research assistance available to every researcher. I am particularly interested in translating scientific curiosity into observable AI capabilities: recognizing overlooked evidence, challenging plausible explanations, and identifying questions worth investigating.
 
-The purpose is to reduce technical and administrative barriers so researchers can devote more time to designing experiments, interpreting evidence, and making discoveries.
